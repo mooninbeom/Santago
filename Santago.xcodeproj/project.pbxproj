@@ -1,0 +1,1170 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0E7AE12FC9B56C00B4D247 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1A0E7AE02FC9B56B00B4D247 /* GoogleService-Info.plist */; };
+		1A0E7AE42FC9B66A00B4D247 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 1A0E7AE32FC9B66A00B4D247 /* FirebaseAnalytics */; };
+		1A0E7AE62FC9B66A00B4D247 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1A0E7AE52FC9B66A00B4D247 /* FirebaseCore */; };
+		1A0E7AE82FC9B66A00B4D247 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 1A0E7AE72FC9B66A00B4D247 /* FirebaseCrashlytics */; };
+		1ADE475D2FBDAB4800AB501A /* NMapsMap in Frameworks */ = {isa = PBXBuildFile; productRef = 1ADE475C2FBDAB4800AB501A /* NMapsMap */; };
+		700000000000000000000101 /* SantagoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000001 /* SantagoApp.swift */; };
+		700000000000000000000102 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000002 /* AppRootView.swift */; };
+		700000000000000000000103 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000003 /* Models.swift */; };
+		700000000000000000000104 /* StoredModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000004 /* StoredModels.swift */; };
+		700000000000000000000105 /* MountainData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000005 /* MountainData.swift */; };
+		700000000000000000000106 /* PhotoLibraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000006 /* PhotoLibraryService.swift */; };
+		700000000000000000000107 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000007 /* AppViewModel.swift */; };
+		700000000000000000000108 /* SantagoTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000008 /* SantagoTheme.swift */; };
+		700000000000000000000109 /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000009 /* Views.swift */; };
+		700000000000000000000110 /* mountains.json in Resources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000010 /* mountains.json */; };
+		700000000000000000000111 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000011 /* Assets.xcassets */; };
+		700000000000000000000112 /* MatchingAndGroupingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000012 /* MatchingAndGroupingTests.swift */; };
+		700000000000000000000113 /* PersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000013 /* PersistenceTests.swift */; };
+		700000000000000000000114 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000015 /* SplashView.swift */; };
+		700000000000000000000115 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000016 /* LaunchScreen.storyboard */; };
+		700000000000000000000116 /* ExpansionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000017 /* ExpansionModels.swift */; };
+		700000000000000000000117 /* ExpansionScaffoldService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000018 /* ExpansionScaffoldService.swift */; };
+		700000000000000000000118 /* MountainInfoPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000019 /* MountainInfoPreview.swift */; };
+		700000000000000000000119 /* RepresentativePhotoSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000020 /* RepresentativePhotoSelector.swift */; };
+		700000000000000000000120 /* MountainDescriptionCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000023 /* MountainDescriptionCatalog.swift */; };
+		700000000000000000000121 /* CoreMLPhotoSceneAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000024 /* CoreMLPhotoSceneAnalyzer.swift */; };
+		700000000000000000000122 /* SantagoSummitSceneClassifier.mlmodel in Resources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000025 /* SantagoSummitSceneClassifier.mlmodel */; };
+		700000000000000000000123 /* cheonmasan_summit_marker_holdout.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000026 /* cheonmasan_summit_marker_holdout.jpg */; };
+		700000000000000000000124 /* SantagoNotificationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000027 /* SantagoNotificationDelegate.swift */; };
+		700000000000000000000125 /* PresentationViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000028 /* PresentationViewModelTests.swift */; };
+		700000000000000000000B01 /* LaunchLoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A01 /* LaunchLoadingView.swift */; };
+		700000000000000000000B02 /* PermissionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A02 /* PermissionView.swift */; };
+		700000000000000000000B03 /* AnalyzingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A03 /* AnalyzingView.swift */; };
+		700000000000000000000B04 /* EmptyAndErrorViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A04 /* EmptyAndErrorViews.swift */; };
+		700000000000000000000B05 /* AlbumDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A05 /* AlbumDashboardView.swift */; };
+		700000000000000000000B06 /* HikeRecordViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A06 /* HikeRecordViews.swift */; };
+		700000000000000000000B07 /* PhotoViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A07 /* PhotoViews.swift */; };
+		700000000000000000000B08 /* SharedAlbumComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A08 /* SharedAlbumComponents.swift */; };
+		700000000000000000000B09 /* MyPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A09 /* MyPageView.swift */; };
+		700000000000000000000B0A /* SantagoPreviewFixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A0A /* SantagoPreviewFixtures.swift */; };
+		700000000000000000000B0B /* AlbumImageCacheService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A0B /* AlbumImageCacheService.swift */; };
+		700000000000000000000B0C /* BackgroundExecutionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A0C /* BackgroundExecutionService.swift */; };
+		700000000000000000000B0D /* AlbumCompletionNotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A0D /* AlbumCompletionNotificationService.swift */; };
+		700000000000000000000B0E /* PhotoAlbumExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A0E /* PhotoAlbumExportService.swift */; };
+		700000000000000000000B0F /* PhotoViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A0F /* PhotoViewer.swift */; };
+		700000000000000000000B10 /* MountainCourseData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A10 /* MountainCourseData.swift */; };
+		700000000000000000000B11 /* mountain_courses.json in Resources */ = {isa = PBXBuildFile; fileRef = 700000000000000000000A11 /* mountain_courses.json */; };
+		70000000000000000000D001 /* AppUseCaseInterfaces.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000000E001 /* AppUseCaseInterfaces.swift */; };
+		70000000000000000000D002 /* HikeRecordRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000000E002 /* HikeRecordRepository.swift */; };
+		70000000000000000000D003 /* SwiftDataHikeRecordRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000000E003 /* SwiftDataHikeRecordRepository.swift */; };
+		70000000000000000000D004 /* AlbumDashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000000E004 /* AlbumDashboardViewModel.swift */; };
+		70000000000000000000D005 /* HikeRecordDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000000E005 /* HikeRecordDetailViewModel.swift */; };
+		70000000000000000000D006 /* MyPageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000000E006 /* MyPageViewModel.swift */; };
+		70000000000000000000D007 /* MountainInfoViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000000E007 /* MountainInfoViewModels.swift */; };
+		70000000000000000001B001 /* HikeRecordCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A001 /* HikeRecordCard.swift */; };
+		70000000000000000001B002 /* HikeRecordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A002 /* HikeRecordDetailView.swift */; };
+		70000000000000000001B004 /* MountainAlbumDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A004 /* MountainAlbumDetailView.swift */; };
+		70000000000000000001B005 /* AlbumPhotoMapSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A005 /* AlbumPhotoMapSection.swift */; };
+		70000000000000000001B006 /* ExpandedAlbumPhotoMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A006 /* ExpandedAlbumPhotoMapView.swift */; };
+		70000000000000000001B007 /* NaverAlbumPhotoMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A007 /* NaverAlbumPhotoMapView.swift */; };
+		70000000000000000001B008 /* AlbumPhotoMapComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A008 /* AlbumPhotoMapComponents.swift */; };
+		70000000000000000001B009 /* AlbumMapEntryCardPreviewLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A009 /* AlbumMapEntryCardPreviewLab.swift */; };
+		70000000000000000001B00A /* AlbumMountainMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A00A /* AlbumMountainMapView.swift */; };
+		70000000000000000001B00B /* HikeCandidateInboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A00B /* HikeCandidateInboxView.swift */; };
+		70000000000000000001B101 /* MountainInfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A101 /* MountainInfoView.swift */; };
+		70000000000000000001B102 /* MountainInfoHomeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A102 /* MountainInfoHomeViews.swift */; };
+		70000000000000000001B103 /* MountainGuideDetailViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A103 /* MountainGuideDetailViews.swift */; };
+		70000000000000000001B104 /* MountainCourseMapViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A104 /* MountainCourseMapViews.swift */; };
+		70000000000000000001B105 /* MountainInfoChallengeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A105 /* MountainInfoChallengeViews.swift */; };
+		70000000000000000001B106 /* MountainInfoSharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A106 /* MountainInfoSharedComponents.swift */; };
+		70000000000000000001B107 /* MountainGuideDisplayExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A107 /* MountainGuideDisplayExtensions.swift */; };
+		70000000000000000001B108 /* MountainCourseDisplayExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000001A108 /* MountainCourseDisplayExtensions.swift */; };
+		70000000000000000002D001 /* AlbumUseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000002E001 /* AlbumUseCases.swift */; };
+		70000000000000000003D001 /* NationalParkBoundaryData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000003E001 /* NationalParkBoundaryData.swift */; };
+		70000000000000000003D002 /* national_park_boundaries.json in Resources */ = {isa = PBXBuildFile; fileRef = 70000000000000000003E002 /* national_park_boundaries.json */; };
+		70000000000000000003D003 /* mountain_boundaries.json in Resources */ = {isa = PBXBuildFile; fileRef = 70000000000000000003E003 /* mountain_boundaries.json */; };
+		70000000000000000004B001 /* HikeCandidateLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000004A001 /* HikeCandidateLabView.swift */; };
+		70000000000000000004B002 /* HikeCandidateExperimentScorer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000004A002 /* HikeCandidateExperimentScorer.swift */; };
+		70000000000000000004B003 /* HikeCandidateScoringIntegrationNotes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70000000000000000004A003 /* HikeCandidateScoringIntegrationNotes.swift */; };
+		70000000000000000005D001 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 70000000000000000005E001 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		700000000000000000000201 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 700000000000000000000300 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 700000000000000000000401;
+			remoteInfo = Santago;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1A0E7AE02FC9B56B00B4D247 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		1ADE475E2FBDADB200AB501A /* Maps.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Maps.xcconfig; sourceTree = "<group>"; };
+		700000000000000000000001 /* SantagoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SantagoApp.swift; sourceTree = "<group>"; };
+		700000000000000000000002 /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppRootView.swift; path = Santago/Presentation/App/Views/AppRootView.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = Santago/Domain/Entities/Models.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000004 /* StoredModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StoredModels.swift; path = Santago/Data/Persistence/StoredModels.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000005 /* MountainData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainData.swift; path = Santago/Data/Mountain/MountainData.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000006 /* PhotoLibraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoLibraryService.swift; path = Santago/Data/Photo/PhotoLibraryService.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000007 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppViewModel.swift; path = Santago/Presentation/App/ViewModels/AppViewModel.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000008 /* SantagoTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SantagoTheme.swift; sourceTree = "<group>"; };
+		700000000000000000000009 /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Views.swift; path = Santago/Presentation/Common/Views/Views.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000010 /* mountains.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mountains.json; sourceTree = "<group>"; };
+		700000000000000000000011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		700000000000000000000012 /* MatchingAndGroupingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchingAndGroupingTests.swift; sourceTree = "<group>"; };
+		700000000000000000000013 /* PersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceTests.swift; sourceTree = "<group>"; };
+		700000000000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		700000000000000000000015 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SplashView.swift; path = Santago/Presentation/App/Views/SplashView.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000016 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		700000000000000000000017 /* ExpansionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExpansionModels.swift; path = Santago/Domain/Entities/ExpansionModels.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000018 /* ExpansionScaffoldService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExpansionScaffoldService.swift; path = Santago/Data/Mountain/ExpansionScaffoldService.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000019 /* MountainInfoPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainInfoPreview.swift; path = Santago/Presentation/MountainInfo/Views/MountainInfoPreview.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000020 /* RepresentativePhotoSelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RepresentativePhotoSelector.swift; path = Santago/Data/Album/RepresentativePhotoSelector.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000021 /* Santago.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Santago.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		700000000000000000000022 /* SantagoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SantagoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		700000000000000000000023 /* MountainDescriptionCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainDescriptionCatalog.swift; path = Santago/Data/Mountain/MountainDescriptionCatalog.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000024 /* CoreMLPhotoSceneAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CoreMLPhotoSceneAnalyzer.swift; path = Santago/Data/ML/CoreMLPhotoSceneAnalyzer.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000025 /* SantagoSummitSceneClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = SantagoSummitSceneClassifier.mlmodel; sourceTree = "<group>"; };
+		700000000000000000000026 /* cheonmasan_summit_marker_holdout.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = cheonmasan_summit_marker_holdout.jpg; sourceTree = "<group>"; };
+		700000000000000000000027 /* SantagoNotificationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SantagoNotificationDelegate.swift; sourceTree = "<group>"; };
+		700000000000000000000028 /* PresentationViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresentationViewModelTests.swift; sourceTree = "<group>"; };
+		700000000000000000000A01 /* LaunchLoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LaunchLoadingView.swift; path = Santago/Presentation/Progress/Views/LaunchLoadingView.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A02 /* PermissionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PermissionView.swift; path = Santago/Presentation/Onboarding/Views/PermissionView.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A03 /* AnalyzingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AnalyzingView.swift; path = Santago/Presentation/Progress/Views/AnalyzingView.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A04 /* EmptyAndErrorViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = EmptyAndErrorViews.swift; path = Santago/Presentation/Common/Views/EmptyAndErrorViews.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A05 /* AlbumDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumDashboardView.swift; path = Santago/Presentation/Album/Views/AlbumDashboardView.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A06 /* HikeRecordViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HikeRecordViews.swift; path = Santago/Presentation/Album/Views/HikeRecordViews.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A07 /* PhotoViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoViews.swift; path = Santago/Presentation/Common/Views/PhotoViews.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A08 /* SharedAlbumComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SharedAlbumComponents.swift; path = Santago/Presentation/Common/Views/SharedAlbumComponents.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A09 /* MyPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MyPageView.swift; path = Santago/Presentation/MyPage/Views/MyPageView.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A0A /* SantagoPreviewFixtures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SantagoPreviewFixtures.swift; path = Santago/Presentation/Common/PreviewSupport/SantagoPreviewFixtures.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A0B /* AlbumImageCacheService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumImageCacheService.swift; path = Santago/Data/Album/AlbumImageCacheService.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A0C /* BackgroundExecutionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BackgroundExecutionService.swift; path = Santago/Data/System/BackgroundExecutionService.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A0D /* AlbumCompletionNotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumCompletionNotificationService.swift; path = Santago/Data/System/AlbumCompletionNotificationService.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A0E /* PhotoAlbumExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoAlbumExportService.swift; path = Santago/Data/Album/PhotoAlbumExportService.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A0F /* PhotoViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoViewer.swift; path = Santago/Presentation/Common/Views/PhotoViewer.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A10 /* MountainCourseData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainCourseData.swift; path = Santago/Data/Mountain/MountainCourseData.swift; sourceTree = SOURCE_ROOT; };
+		700000000000000000000A11 /* mountain_courses.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mountain_courses.json; sourceTree = "<group>"; };
+		70000000000000000000E001 /* AppUseCaseInterfaces.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppUseCaseInterfaces.swift; path = Santago/Domain/Interfaces/AppUseCaseInterfaces.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000000E002 /* HikeRecordRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HikeRecordRepository.swift; path = Santago/Domain/Interfaces/HikeRecordRepository.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000000E003 /* SwiftDataHikeRecordRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SwiftDataHikeRecordRepository.swift; path = Santago/Data/Persistence/SwiftDataHikeRecordRepository.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000000E004 /* AlbumDashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumDashboardViewModel.swift; path = Santago/Presentation/Album/ViewModels/AlbumDashboardViewModel.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000000E005 /* HikeRecordDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HikeRecordDetailViewModel.swift; path = Santago/Presentation/Album/ViewModels/HikeRecordDetailViewModel.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000000E006 /* MyPageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MyPageViewModel.swift; path = Santago/Presentation/MyPage/ViewModels/MyPageViewModel.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000000E007 /* MountainInfoViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainInfoViewModels.swift; path = Santago/Presentation/MountainInfo/ViewModels/MountainInfoViewModels.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A001 /* HikeRecordCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HikeRecordCard.swift; path = Santago/Presentation/Album/Views/HikeRecordCard.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A002 /* HikeRecordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HikeRecordDetailView.swift; path = Santago/Presentation/Album/Views/HikeRecordDetailView.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A004 /* MountainAlbumDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainAlbumDetailView.swift; path = Santago/Presentation/Album/Views/MountainAlbumDetailView.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A005 /* AlbumPhotoMapSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumPhotoMapSection.swift; path = Santago/Presentation/Album/Views/AlbumPhotoMapSection.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A006 /* ExpandedAlbumPhotoMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExpandedAlbumPhotoMapView.swift; path = Santago/Presentation/Album/Views/ExpandedAlbumPhotoMapView.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A007 /* NaverAlbumPhotoMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NaverAlbumPhotoMapView.swift; path = Santago/Presentation/Album/Views/NaverAlbumPhotoMapView.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A008 /* AlbumPhotoMapComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumPhotoMapComponents.swift; path = Santago/Presentation/Album/Views/AlbumPhotoMapComponents.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A009 /* AlbumMapEntryCardPreviewLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumMapEntryCardPreviewLab.swift; path = Santago/Presentation/Album/Views/AlbumMapEntryCardPreviewLab.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A00A /* AlbumMountainMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumMountainMapView.swift; path = Santago/Presentation/Album/Views/AlbumMountainMapView.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A00B /* HikeCandidateInboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HikeCandidateInboxView.swift; path = Santago/Presentation/Album/Views/HikeCandidateInboxView.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A101 /* MountainInfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainInfoView.swift; path = Santago/Presentation/MountainInfo/Views/MountainInfoView.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A102 /* MountainInfoHomeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainInfoHomeViews.swift; path = Santago/Presentation/MountainInfo/Views/MountainInfoHomeViews.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A103 /* MountainGuideDetailViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainGuideDetailViews.swift; path = Santago/Presentation/MountainInfo/Views/MountainGuideDetailViews.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A104 /* MountainCourseMapViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainCourseMapViews.swift; path = Santago/Presentation/MountainInfo/Views/MountainCourseMapViews.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A105 /* MountainInfoChallengeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainInfoChallengeViews.swift; path = Santago/Presentation/MountainInfo/Views/MountainInfoChallengeViews.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A106 /* MountainInfoSharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainInfoSharedComponents.swift; path = Santago/Presentation/MountainInfo/Views/MountainInfoSharedComponents.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A107 /* MountainGuideDisplayExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainGuideDisplayExtensions.swift; path = Santago/Presentation/MountainInfo/Views/MountainGuideDisplayExtensions.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000001A108 /* MountainCourseDisplayExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MountainCourseDisplayExtensions.swift; path = Santago/Presentation/MountainInfo/Views/MountainCourseDisplayExtensions.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000002E001 /* AlbumUseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumUseCases.swift; path = Santago/Data/Album/AlbumUseCases.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000003E001 /* NationalParkBoundaryData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NationalParkBoundaryData.swift; path = Santago/Data/Mountain/NationalParkBoundaryData.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000003E002 /* national_park_boundaries.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = national_park_boundaries.json; sourceTree = "<group>"; };
+		70000000000000000003E003 /* mountain_boundaries.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = mountain_boundaries.json; sourceTree = "<group>"; };
+		70000000000000000004A001 /* HikeCandidateLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HikeCandidateLabView.swift; path = Santago/Presentation/Experiment/Views/HikeCandidateLabView.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000004A002 /* HikeCandidateExperimentScorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HikeCandidateExperimentScorer.swift; path = Santago/Presentation/Experiment/Models/HikeCandidateExperimentScorer.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000004A003 /* HikeCandidateScoringIntegrationNotes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HikeCandidateScoringIntegrationNotes.swift; path = Santago/Presentation/Experiment/Models/HikeCandidateScoringIntegrationNotes.swift; sourceTree = SOURCE_ROOT; };
+		70000000000000000005E001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		700000000000000000000501 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0E7AE42FC9B66A00B4D247 /* FirebaseAnalytics in Frameworks */,
+				1A0E7AE82FC9B66A00B4D247 /* FirebaseCrashlytics in Frameworks */,
+				1A0E7AE62FC9B66A00B4D247 /* FirebaseCore in Frameworks */,
+				1ADE475D2FBDAB4800AB501A /* NMapsMap in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		700000000000000000000502 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		700000000000000000000601 = {
+			isa = PBXGroup;
+			children = (
+				1A0E7AE02FC9B56B00B4D247 /* GoogleService-Info.plist */,
+				1ADE475E2FBDADB200AB501A /* Maps.xcconfig */,
+				700000000000000000000602 /* Santago */,
+				700000000000000000000603 /* SantagoTests */,
+				700000000000000000000604 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		700000000000000000000602 /* Santago */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C01 /* App */,
+				700000000000000000000C12 /* Domain */,
+				700000000000000000000C15 /* Data */,
+				700000000000000000000C1C /* Presentation */,
+				700000000000000000000C04 /* DesignSystem */,
+				700000000000000000000C06 /* Resources */,
+				700000000000000000000011 /* Assets.xcassets */,
+				700000000000000000000016 /* LaunchScreen.storyboard */,
+				700000000000000000000014 /* Info.plist */,
+				70000000000000000005E001 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Santago;
+			sourceTree = "<group>";
+		};
+		700000000000000000000603 /* SantagoTests */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000012 /* MatchingAndGroupingTests.swift */,
+				700000000000000000000013 /* PersistenceTests.swift */,
+				700000000000000000000028 /* PresentationViewModelTests.swift */,
+				700000000000000000000C10 /* Resources */,
+			);
+			path = SantagoTests;
+			sourceTree = "<group>";
+		};
+		700000000000000000000604 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000021 /* Santago.app */,
+				700000000000000000000022 /* SantagoTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C01 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000001 /* SantagoApp.swift */,
+				700000000000000000000027 /* SantagoNotificationDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C02 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000003 /* Models.swift */,
+				700000000000000000000017 /* ExpansionModels.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C04 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000008 /* SantagoTheme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C06 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000010 /* mountains.json */,
+				700000000000000000000A11 /* mountain_courses.json */,
+				70000000000000000003E002 /* national_park_boundaries.json */,
+				70000000000000000003E003 /* mountain_boundaries.json */,
+				700000000000000000000C07 /* MLModels */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C07 /* MLModels */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000025 /* SantagoSummitSceneClassifier.mlmodel */,
+			);
+			path = MLModels;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C10 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000026 /* cheonmasan_summit_marker_holdout.jpg */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C12 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C02 /* Entities */,
+				700000000000000000000C13 /* Interfaces */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C13 /* Interfaces */ = {
+			isa = PBXGroup;
+			children = (
+				70000000000000000000E001 /* AppUseCaseInterfaces.swift */,
+				70000000000000000000E002 /* HikeRecordRepository.swift */,
+			);
+			path = Interfaces;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C15 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C16 /* Persistence */,
+				700000000000000000000C17 /* Mountain */,
+				700000000000000000000C18 /* Photo */,
+				700000000000000000000C19 /* Album */,
+				700000000000000000000C1A /* System */,
+				700000000000000000000C1B /* ML */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C16 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000004 /* StoredModels.swift */,
+				70000000000000000000E003 /* SwiftDataHikeRecordRepository.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C17 /* Mountain */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000005 /* MountainData.swift */,
+				700000000000000000000018 /* ExpansionScaffoldService.swift */,
+				700000000000000000000A10 /* MountainCourseData.swift */,
+				70000000000000000003E001 /* NationalParkBoundaryData.swift */,
+				700000000000000000000023 /* MountainDescriptionCatalog.swift */,
+			);
+			path = Mountain;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C18 /* Photo */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000006 /* PhotoLibraryService.swift */,
+			);
+			path = Photo;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C19 /* Album */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000020 /* RepresentativePhotoSelector.swift */,
+				70000000000000000002E001 /* AlbumUseCases.swift */,
+				700000000000000000000A0B /* AlbumImageCacheService.swift */,
+				700000000000000000000A0E /* PhotoAlbumExportService.swift */,
+			);
+			path = Album;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C1A /* System */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000A0C /* BackgroundExecutionService.swift */,
+				700000000000000000000A0D /* AlbumCompletionNotificationService.swift */,
+			);
+			path = System;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C1B /* ML */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000024 /* CoreMLPhotoSceneAnalyzer.swift */,
+			);
+			path = ML;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C1C /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C1D /* App */,
+				700000000000000000000C29 /* Progress */,
+				700000000000000000000C20 /* Album */,
+				700000000000000000000C23 /* MountainInfo */,
+				700000000000000000000C31 /* Experiment */,
+				700000000000000000000C26 /* MyPage */,
+				700000000000000000000C2C /* Onboarding */,
+				700000000000000000000C2E /* Common */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C1D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C1E /* Views */,
+				700000000000000000000C1F /* ViewModels */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C1E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000002 /* AppRootView.swift */,
+				700000000000000000000015 /* SplashView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C1F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000007 /* AppViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C20 /* Album */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C21 /* Views */,
+				700000000000000000000C22 /* ViewModels */,
+			);
+			path = Album;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C21 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000A05 /* AlbumDashboardView.swift */,
+				700000000000000000000A06 /* HikeRecordViews.swift */,
+				70000000000000000001A001 /* HikeRecordCard.swift */,
+				70000000000000000001A002 /* HikeRecordDetailView.swift */,
+				70000000000000000001A005 /* AlbumPhotoMapSection.swift */,
+				70000000000000000001A006 /* ExpandedAlbumPhotoMapView.swift */,
+				70000000000000000001A007 /* NaverAlbumPhotoMapView.swift */,
+				70000000000000000001A009 /* AlbumMapEntryCardPreviewLab.swift */,
+				70000000000000000001A00A /* AlbumMountainMapView.swift */,
+				70000000000000000001A008 /* AlbumPhotoMapComponents.swift */,
+				70000000000000000001A004 /* MountainAlbumDetailView.swift */,
+				70000000000000000001A00B /* HikeCandidateInboxView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C22 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				70000000000000000000E004 /* AlbumDashboardViewModel.swift */,
+				70000000000000000000E005 /* HikeRecordDetailViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C23 /* MountainInfo */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C24 /* Views */,
+				700000000000000000000C25 /* ViewModels */,
+			);
+			path = MountainInfo;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C24 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000019 /* MountainInfoPreview.swift */,
+				70000000000000000001A101 /* MountainInfoView.swift */,
+				70000000000000000001A102 /* MountainInfoHomeViews.swift */,
+				70000000000000000001A103 /* MountainGuideDetailViews.swift */,
+				70000000000000000001A104 /* MountainCourseMapViews.swift */,
+				70000000000000000001A105 /* MountainInfoChallengeViews.swift */,
+				70000000000000000001A106 /* MountainInfoSharedComponents.swift */,
+				70000000000000000001A107 /* MountainGuideDisplayExtensions.swift */,
+				70000000000000000001A108 /* MountainCourseDisplayExtensions.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C25 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				70000000000000000000E007 /* MountainInfoViewModels.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C26 /* MyPage */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C27 /* Views */,
+				700000000000000000000C28 /* ViewModels */,
+			);
+			path = MyPage;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C27 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000A09 /* MyPageView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C28 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				70000000000000000000E006 /* MyPageViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C29 /* Progress */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C2A /* Views */,
+				700000000000000000000C2B /* ViewModels */,
+			);
+			path = Progress;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C2A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000A01 /* LaunchLoadingView.swift */,
+				700000000000000000000A03 /* AnalyzingView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C2B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C2C /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C2D /* Views */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C2D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000A02 /* PermissionView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C2E /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C2F /* Views */,
+				700000000000000000000C30 /* PreviewSupport */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C2F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000009 /* Views.swift */,
+				700000000000000000000A04 /* EmptyAndErrorViews.swift */,
+				700000000000000000000A07 /* PhotoViews.swift */,
+				700000000000000000000A0F /* PhotoViewer.swift */,
+				700000000000000000000A08 /* SharedAlbumComponents.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C30 /* PreviewSupport */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000A0A /* SantagoPreviewFixtures.swift */,
+			);
+			path = PreviewSupport;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C31 /* Experiment */ = {
+			isa = PBXGroup;
+			children = (
+				700000000000000000000C33 /* Models */,
+				700000000000000000000C32 /* Views */,
+			);
+			path = Experiment;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C32 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				70000000000000000004A001 /* HikeCandidateLabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		700000000000000000000C33 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				70000000000000000004A002 /* HikeCandidateExperimentScorer.swift */,
+				70000000000000000004A003 /* HikeCandidateScoringIntegrationNotes.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		700000000000000000000401 /* Santago */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000801 /* Build configuration list for PBXNativeTarget "Santago" */;
+			buildPhases = (
+				700000000000000000000701 /* Sources */,
+				700000000000000000000501 /* Frameworks */,
+				700000000000000000000702 /* Resources */,
+				1A0E7AEA2FC9C00000B4D247 /* Firebase Crashlytics */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Santago;
+			productName = Santago;
+			productReference = 700000000000000000000021 /* Santago.app */;
+			productType = "com.apple.product-type.application";
+		};
+		700000000000000000000402 /* SantagoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000802 /* Build configuration list for PBXNativeTarget "SantagoTests" */;
+			buildPhases = (
+				700000000000000000000703 /* Sources */,
+				700000000000000000000502 /* Frameworks */,
+				700000000000000000000704 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				700000000000000000000202 /* PBXTargetDependency */,
+			);
+			name = SantagoTests;
+			productName = SantagoTests;
+			productReference = 700000000000000000000022 /* SantagoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		700000000000000000000300 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					700000000000000000000401 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					700000000000000000000402 = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = 700000000000000000000401;
+					};
+				};
+			};
+			buildConfigurationList = 700000000000000000000800 /* Build configuration list for PBXProject "Santago" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ko,
+			);
+			mainGroup = 700000000000000000000601;
+			packageReferences = (
+				1ADE475B2FBDAB4800AB501A /* XCRemoteSwiftPackageReference "SPM-NMapsMap" */,
+				1A0E7AE22FC9B66A00B4D247 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 700000000000000000000604 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				700000000000000000000401 /* Santago */,
+				700000000000000000000402 /* SantagoTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		700000000000000000000702 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				700000000000000000000111 /* Assets.xcassets in Resources */,
+				700000000000000000000115 /* LaunchScreen.storyboard in Resources */,
+				1A0E7AE12FC9B56C00B4D247 /* GoogleService-Info.plist in Resources */,
+				70000000000000000005D001 /* PrivacyInfo.xcprivacy in Resources */,
+				700000000000000000000110 /* mountains.json in Resources */,
+				700000000000000000000B11 /* mountain_courses.json in Resources */,
+				70000000000000000003D002 /* national_park_boundaries.json in Resources */,
+				70000000000000000003D003 /* mountain_boundaries.json in Resources */,
+				700000000000000000000122 /* SantagoSummitSceneClassifier.mlmodel in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		700000000000000000000704 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				700000000000000000000123 /* cheonmasan_summit_marker_holdout.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1A0E7AEA2FC9C00000B4D247 /* Firebase Crashlytics */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(BUILD_DIR)/../../SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/run",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${PRODUCT_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${PRODUCT_NAME}.debug.dylib",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist",
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/GoogleService-Info.plist",
+				"$(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)",
+			);
+			name = "Firebase Crashlytics";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${BUILD_DIR%/Build/*}/SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/run\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		700000000000000000000701 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				700000000000000000000101 /* SantagoApp.swift in Sources */,
+				700000000000000000000102 /* AppRootView.swift in Sources */,
+				700000000000000000000114 /* SplashView.swift in Sources */,
+				700000000000000000000124 /* SantagoNotificationDelegate.swift in Sources */,
+				700000000000000000000103 /* Models.swift in Sources */,
+				700000000000000000000104 /* StoredModels.swift in Sources */,
+				700000000000000000000116 /* ExpansionModels.swift in Sources */,
+				700000000000000000000105 /* MountainData.swift in Sources */,
+				700000000000000000000106 /* PhotoLibraryService.swift in Sources */,
+				700000000000000000000107 /* AppViewModel.swift in Sources */,
+				700000000000000000000117 /* ExpansionScaffoldService.swift in Sources */,
+				700000000000000000000B10 /* MountainCourseData.swift in Sources */,
+				700000000000000000000119 /* RepresentativePhotoSelector.swift in Sources */,
+				700000000000000000000120 /* MountainDescriptionCatalog.swift in Sources */,
+				700000000000000000000121 /* CoreMLPhotoSceneAnalyzer.swift in Sources */,
+				700000000000000000000B0B /* AlbumImageCacheService.swift in Sources */,
+				700000000000000000000B0C /* BackgroundExecutionService.swift in Sources */,
+				700000000000000000000B0D /* AlbumCompletionNotificationService.swift in Sources */,
+				700000000000000000000B0E /* PhotoAlbumExportService.swift in Sources */,
+				700000000000000000000108 /* SantagoTheme.swift in Sources */,
+				700000000000000000000109 /* Views.swift in Sources */,
+				700000000000000000000B01 /* LaunchLoadingView.swift in Sources */,
+				700000000000000000000B02 /* PermissionView.swift in Sources */,
+				700000000000000000000B03 /* AnalyzingView.swift in Sources */,
+				700000000000000000000B04 /* EmptyAndErrorViews.swift in Sources */,
+				700000000000000000000B05 /* AlbumDashboardView.swift in Sources */,
+				700000000000000000000B06 /* HikeRecordViews.swift in Sources */,
+				700000000000000000000B07 /* PhotoViews.swift in Sources */,
+				700000000000000000000B0F /* PhotoViewer.swift in Sources */,
+				700000000000000000000B08 /* SharedAlbumComponents.swift in Sources */,
+				700000000000000000000B09 /* MyPageView.swift in Sources */,
+				700000000000000000000118 /* MountainInfoPreview.swift in Sources */,
+				700000000000000000000B0A /* SantagoPreviewFixtures.swift in Sources */,
+				70000000000000000000D001 /* AppUseCaseInterfaces.swift in Sources */,
+				70000000000000000000D002 /* HikeRecordRepository.swift in Sources */,
+				70000000000000000000D003 /* SwiftDataHikeRecordRepository.swift in Sources */,
+				70000000000000000000D004 /* AlbumDashboardViewModel.swift in Sources */,
+				70000000000000000000D005 /* HikeRecordDetailViewModel.swift in Sources */,
+				70000000000000000000D006 /* MyPageViewModel.swift in Sources */,
+				70000000000000000000D007 /* MountainInfoViewModels.swift in Sources */,
+				70000000000000000001B001 /* HikeRecordCard.swift in Sources */,
+				70000000000000000001B002 /* HikeRecordDetailView.swift in Sources */,
+				70000000000000000001B005 /* AlbumPhotoMapSection.swift in Sources */,
+				70000000000000000001B006 /* ExpandedAlbumPhotoMapView.swift in Sources */,
+				70000000000000000001B007 /* NaverAlbumPhotoMapView.swift in Sources */,
+				70000000000000000001B009 /* AlbumMapEntryCardPreviewLab.swift in Sources */,
+				70000000000000000001B00A /* AlbumMountainMapView.swift in Sources */,
+				70000000000000000001B008 /* AlbumPhotoMapComponents.swift in Sources */,
+				70000000000000000001B004 /* MountainAlbumDetailView.swift in Sources */,
+				70000000000000000001B00B /* HikeCandidateInboxView.swift in Sources */,
+				70000000000000000001B101 /* MountainInfoView.swift in Sources */,
+				70000000000000000001B102 /* MountainInfoHomeViews.swift in Sources */,
+				70000000000000000001B103 /* MountainGuideDetailViews.swift in Sources */,
+				70000000000000000001B104 /* MountainCourseMapViews.swift in Sources */,
+				70000000000000000001B105 /* MountainInfoChallengeViews.swift in Sources */,
+				70000000000000000001B106 /* MountainInfoSharedComponents.swift in Sources */,
+				70000000000000000001B107 /* MountainGuideDisplayExtensions.swift in Sources */,
+				70000000000000000001B108 /* MountainCourseDisplayExtensions.swift in Sources */,
+				70000000000000000002D001 /* AlbumUseCases.swift in Sources */,
+				70000000000000000003D001 /* NationalParkBoundaryData.swift in Sources */,
+				70000000000000000004B001 /* HikeCandidateLabView.swift in Sources */,
+				70000000000000000004B002 /* HikeCandidateExperimentScorer.swift in Sources */,
+				70000000000000000004B003 /* HikeCandidateScoringIntegrationNotes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		700000000000000000000703 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				700000000000000000000112 /* MatchingAndGroupingTests.swift in Sources */,
+				700000000000000000000113 /* PersistenceTests.swift in Sources */,
+				700000000000000000000125 /* PresentationViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		700000000000000000000202 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 700000000000000000000401 /* Santago */;
+			targetProxy = 700000000000000000000201 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		700000000000000000000901 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1ADE475E2FBDADB200AB501A /* Maps.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		700000000000000000000902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1ADE475E2FBDADB200AB501A /* Maps.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		700000000000000000000903 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2026060201;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = VF8R3A969C;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Santago/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "산타고";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.santago.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		700000000000000000000904 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2026060201;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = VF8R3A969C;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Santago/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "산타고";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.santago.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		700000000000000000000905 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.santago.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Santago.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Santago";
+			};
+			name = Debug;
+		};
+		700000000000000000000906 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.santago.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Santago.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Santago";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		700000000000000000000800 /* Build configuration list for PBXProject "Santago" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000901 /* Debug */,
+				700000000000000000000902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000801 /* Build configuration list for PBXNativeTarget "Santago" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000903 /* Debug */,
+				700000000000000000000904 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000802 /* Build configuration list for PBXNativeTarget "SantagoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000905 /* Debug */,
+				700000000000000000000906 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1A0E7AE22FC9B66A00B4D247 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.14.0;
+			};
+		};
+		1ADE475B2FBDAB4800AB501A /* XCRemoteSwiftPackageReference "SPM-NMapsMap" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/navermaps/SPM-NMapsMap";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.23.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1A0E7AE32FC9B66A00B4D247 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1A0E7AE22FC9B66A00B4D247 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		1A0E7AE52FC9B66A00B4D247 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1A0E7AE22FC9B66A00B4D247 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		1A0E7AE72FC9B66A00B4D247 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1A0E7AE22FC9B66A00B4D247 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		1ADE475C2FBDAB4800AB501A /* NMapsMap */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1ADE475B2FBDAB4800AB501A /* XCRemoteSwiftPackageReference "SPM-NMapsMap" */;
+			productName = NMapsMap;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 700000000000000000000300 /* Project object */;
+}
